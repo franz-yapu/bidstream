@@ -23,7 +23,7 @@
   },
   "devDependencies": {
     "@bidstream/testing": "^0.0.0",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "scripts": {
     "dev": "node --import tsx --watch src/main.ts",

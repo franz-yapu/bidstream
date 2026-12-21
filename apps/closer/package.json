@@ -25,7 +25,7 @@
     "@bidstream/projector": "^0.0.0",
     "@bidstream/relay": "^0.0.0",
     "@bidstream/testing": "^0.0.0",
-    "tsx": "^4.23.15"
+    "tsx": "^4.23.16"
   },
   "scripts": {
     "dev": "tsx watch src/main.ts",
